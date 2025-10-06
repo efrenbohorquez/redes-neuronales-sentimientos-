@@ -54,9 +54,9 @@ PROYECTO AMAZON REDNEURONAL/
 ### 1. Configuración del Entorno
 
 ```bash
-# Clonar el repositorio (si aplica)
-git clone <repository-url>
-cd "PROYECTO AMAZON REDNEURONAL"
+# Clonar el repositorio
+git clone https://github.com/efrenbohorquez/redes-neuronales-sentimientos-.git
+cd "redes-neuronales-sentimientos-"
 
 # Crear entorno virtual (recomendado)
 python -m venv venv
